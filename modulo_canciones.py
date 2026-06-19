@@ -30,14 +30,18 @@ def imprimir_cancion(cancion):
 
 
 # -------- transacciones ----------------------
-def agregar_cancion():0
+def agregar_cancion():
     pass
 
 
 def mostrar_canciones():
     # este es un listar!
-    pass
-
+    if len(canciones_list)==0:
+        print('Error, no hay datos cargados')
+    else:
+        for cancion in canciones_list:
+            imprimir_cancion(cancion)
+    return False
 def buscar_cancion():
     # se ingresa el título de la canción y 
     # se busca en la BD
